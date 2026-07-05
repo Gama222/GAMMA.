@@ -1,0 +1,315 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+
+body{
+
+
+    background:#111;
+    color:white;
+    font-family:Arial;
+    margin:0;
+
+
+}
+
+
+
+
+
+
+.site{
+
+
+    width:100%;
+    margin:auto;
+    min-height:100vh;
+
+
+    display:grid;
+
+
+    grid-template-rows:80px 400px auto 100px;
+
+
+}
+
+
+header{
+
+
+    background:#5536a8;
+
+
+    display:grid;
+
+
+    grid-template-columns:200px 1fr;
+
+
+    align-items:center;
+
+
+    padding:20px;
+
+
+    z-index:2;
+
+
+}
+
+
+
+
+
+
+header h1{
+
+
+    font-size:29px;
+    font-family: times new roman;
+
+
+}
+
+
+#amarelo{color:yellow;}
+.ini h2 a{font-family: inter; 
+font-size: 20px;
+color: white; }
+.cnt{margin-right: 130px; }
+.sub{text-align:center; color:yellow;
+    width: 100%;
+    height: 5vh;
+}
+
+
+
+
+
+
+nav{
+
+
+    display:grid;
+
+
+    grid-template-columns:repeat(6,auto);
+
+
+    justify-content:end;
+
+
+    gap:25px;
+
+
+}
+
+
+
+
+
+
+nav a{
+
+
+    color:black;
+
+
+    text-decoration:none;
+
+
+    font-size:14px;
+
+
+}
+
+
+
+
+
+
+
+
+.banner{
+
+
+    overflow:hidden;
+
+
+}
+
+
+
+
+
+
+.banner img{
+
+
+    width:100%;
+
+
+    height:100%;
+
+
+    object-fit:cover;
+
+
+}
+
+
+.destaque{
+
+
+    display:grid;
+
+
+    grid-template-columns:1fr 1fr;
+
+
+    gap:40px;
+
+
+    padding:50px;
+
+
+}
+
+
+
+
+
+
+.destaque img{
+
+
+    width:100%;
+
+
+}
+
+
+
+
+
+
+.texto{
+
+
+    display:grid;
+
+
+
+}
+.texto>h2{font-size: 100px;}
+.preco{font-size: 40px;
+margin-top: 40px;}
+
+
+
+
+
+.dados{
+
+
+    display:grid;
+
+
+    grid-template-columns:1fr 1fr;
+
+
+    gap:20px;
+    margin-bottom: 26vh;
+
+
+}
+
+
+
+
+
+
+.dados div{
+
+
+    background:#555;
+
+
+    padding:10px;
+
+
+}
+
+
+
+
+
+
+.dados strong{
+
+
+    display:block;
+
+
+    color:#e5c300;
+
+
+}
+
+
+
+
+
+
+.preco{
+
+
+    color:#e5c300;
+
+
+}
+
+
+
+
+footer{
+
+
+    background:#5536a8;
+
+
+    display:grid;
+
+
+    place-items:center;
+}
+
+
+
+#textoCima{grid-column: 1 / -1;
+margin-top: 20px;}
+
+#textoCima>h1{text-align: center;
+font-family: Kaisei Decol;
+font-size: 48px;
+margin-bottom: 12px;}
+
+#textoCima>span{text-align: center;
+width: 100%;
+display: inline-block;}
+
+.texto>h2{font-size: 32px;
+font-family: Hedvig Letters Serif;
+margin-bottom: 0;
+margin-top: 35px;}
+
+.texto>p{font-family: Hedvig Letters Serif;
+font-size: 32px;}
+
+.logo{margin-left: 20px;}

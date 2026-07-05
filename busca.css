@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+   
+}
+
+body{
+    background:#12131f;
+}
+
+
+
+header{
+    width:100%;
+    height:75px;
+    background:#5636d8;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 80px;
+}
+
+.logo{
+    font-size:28px;
+    color:#ffffff;
+    text-decoration:none;
+}
+
+nav{
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#111;
+    font-size:22px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:white;
+}
+.busca{color:yellow;}
+
+
+
+.pesquisa{
+    background:linear-gradient(90deg,#8d5373,#8657b3);
+    padding:30px 70px;
+}
+
+.barra{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.barra label{
+    font-size:22px;
+}
+
+.barra input{
+    width:220px;
+    height:38px;
+    padding-left:10px;
+    font-size:18px;
+}
+
+.barra button{
+    height:38px;
+    padding:0 25px;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.pesquisa h2{
+    color:white;
+    margin-top:20px;
+    font-size:22px;
+}
+
+
+
+.cards{
+    display:flex;
+    gap:80px;
+    padding:50px 70px;
+}
+
+.card{
+    width:350px;
+    background:white;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.texto{
+    padding:18px;
+}
+
+.texto p{
+    font-size:22px;
+    color:#333;
+}
+
+.texto span{
+    display:block;
+    margin-top:20px;
+    font-size:20px;
+    color:yellow;
+}
+
+
+footer{
+    margin-top:120px;
+    width:100%;
+    height:90px;
+    background:#5636d8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:22px;
+}

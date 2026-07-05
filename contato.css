@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+   
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    background:linear-gradient(90deg,#915274,#8358b2);
+}
+
+header{
+    width:100%;
+    height:75px;
+    background:#5636d8;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 90px;
+}
+
+.logo{
+    font-size:28px;
+    color:#111;
+}
+.cnt{color:yellow;}
+
+nav{
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#111;
+    font-size:22px;
+    font-weight:normal;
+}
+
+nav a:hover{
+    color:white;
+}
+
+.contato{
+    flex:1;
+    padding:60px;
+}
+
+.contato h1{
+    font-size:55px;
+    font-weight:normal;
+    color:#ffd45c;
+    margin-bottom:20px;
+}
+
+.contato p{
+    font-size:20px;
+    color:white;
+    margin-bottom:40px;
+}
+
+.card{
+    width:560px;
+    background:rgba(185,210,255,.45);
+    padding:30px;
+}
+
+.card h2{
+    font-size:40px;
+    font-weight:normal;
+    color:#222;
+    margin-bottom:25px;
+}
+
+form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.grupo{
+    display:flex;
+    flex-direction:column;
+}
+
+.grupo label{
+    font-size:22px;
+    color:white;
+    margin-bottom:8px;
+}
+
+.grupo input{
+    height:40px;
+    padding-left:10px;
+    font-size:18px;
+    border:none;
+    outline:none;
+    background:#8fa2dc;
+    color:white;
+}
+
+.grupo input::placeholder{
+    color:white;
+}
+
+button{
+    grid-column:1/3;
+    width:120px;
+    height:40px;
+    margin:auto;
+    font-size:22px;
+    cursor:pointer;
+}
+
+footer{
+    width:100%;
+    height:90px;
+    background:#5636d8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:20px;
+    margin-top:auto;
+}
